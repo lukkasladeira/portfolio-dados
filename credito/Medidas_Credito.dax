@@ -1,0 +1,20 @@
+// Contratos
+Contratos = COUNTROWS(Carteira)
+
+// Saldo total
+Saldo total = SUM(Carteira[saldo])
+
+// Casos 90d
+Casos 90d = CALCULATE([Contratos], KEEPFILTERS(Carteira[atraso] >= 90)) + 0
+
+// Saldo 90d
+Saldo 90d = CALCULATE([Saldo total], KEEPFILTERS(Carteira[atraso] >= 90)) + 0
+
+// Taxa por contrato
+Taxa por contrato = DIVIDE([Casos 90d], [Contratos])
+
+// Taxa por saldo
+Taxa por saldo = DIVIDE([Saldo 90d], [Saldo total])
+
+// Saldo médio 90d
+Saldo médio 90d = DIVIDE([Saldo 90d], [Casos 90d])
