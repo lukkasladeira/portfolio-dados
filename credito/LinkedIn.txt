@@ -1,0 +1,14 @@
+Qual modalidade merece atenção primeiro quando o atraso aumenta?
+
+Depende da decisão. Em um estudo de portfólio com 12 mil contratos simulados, comparei dois indicadores de atraso de 90 dias ou mais.
+
+• Por quantidade, o crédito pessoal concentrou 655 dos 1.050 casos.
+• Por saldo devedor, veículos liderou com quase R$ 5 milhões, mesmo com apenas 157 casos.
+
+A explicação está no saldo médio dos contratos em atraso. Em veículos, ele foi 6,7 vezes maior que no crédito pessoal.
+
+Para dimensionar o atendimento, eu começaria pelo número de contratos. Para monitorar a exposição financeira, acompanharia também o saldo associado. Esse saldo não equivale à perda efetiva.
+
+O projeto combina SQL, Python e um painel interativo em HTML. Usei apoio de IA para construir a simulação, o código e a apresentação. Os resultados ilustram uma escolha de indicadores e não representam uma instituição real.
+
+#AnaliseDeDados #SQL #Python #RiscoDeCredito
