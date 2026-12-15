@@ -1,22 +1,29 @@
-# Lucas Ladeira | Análise de Dados
+# Lucas Ladeira | Análise de dados
 
-Minha experiência em educação e gestão de projetos me levou a investigar como indicadores podem orientar decisões sobre permanência de alunos e alocação de recursos.
+Minha experiência em gestão educacional me levou a uma pergunta que orienta este portfólio. **Como escolher um indicador que ajude uma equipe a decidir onde concentrar seus esforços?**
 
-[LinkedIn](https://www.linkedin.com/in/ladeiralucas/)
+Os dois estudos usam dados simulados. Para uma leitura rápida, abra os relatórios executivos de uma página. Para conferir os cálculos, consulte as bases, as consultas SQL e os scripts de cada pasta.
 
-## 01 · Educação — Quando procurar o aluno?
+## 01 · Permanência em cursos de idiomas
 
-**Como organizar 100 conversas de apoio em uma escola de idiomas com 1.000 alunos?** Comparei cinco critérios de frequência. Com três faltas ou mais, a lista inclui 44% das desistências posteriores.
+Uma equipe pode fazer 100 contatos individuais entre 1.000 estudantes. O critério de três ou mais faltas alcança 33 das 75 desistências posteriores. As outras 42 mostram por que também é importante oferecer apoio aberto a todas as turmas.
 
-[Estudo e indicadores](educacao/README.md) · [PDF](educacao/Educacao_Lucas_Ladeira.pdf) · [SQL](educacao/indicadores.sql) · [Python](educacao/gerar.py)
+[Relatório executivo](educacao/Educacao_Lucas_Ladeira.pdf) · [Método e resultados](educacao/README.md) · [SQL](educacao/indicadores.sql) · [Python](educacao/gerar.py) · [Power BI](educacao/PowerBI.md) · [DAX](educacao/Medidas_Permanencia.dax)
 
-## 02 · Crédito — Onde o atraso pesa mais?
+## 02 · Risco de crédito
 
-**Como a decisão muda quando se considera o saldo em vez da quantidade de contratos?** Em 12.000 contratos, crédito pessoal lidera em frequência de atraso e veículos em exposição financeira.
+Em uma carteira de 12.000 contratos, o crédito pessoal tem a maior frequência de atrasos de 90 dias ou mais (13,63%). Veículos concentra o maior saldo associado a esses atrasos (R$ 4.996.504). Uma medida orienta o dimensionamento do atendimento e a outra ajuda a monitorar a exposição financeira.
 
-[Estudo e indicadores](credito/README.md) · [PDF](credito/Credito_Lucas_Ladeira.pdf) · [SQL](credito/analise.sql) · [Python](credito/executar.py)
+[Relatório executivo](credito/Credito_Lucas_Ladeira.pdf) · [Método e resultados](credito/README.md) · [SQL](credito/analise.sql) · [Python](credito/executar.py) · [Power BI](credito/PowerBI.md) · [DAX](credito/Medidas_Credito.dax)
 
-## Explorar os painéis
-Baixe o repositório em Code → Download ZIP, extraia os arquivos e abra index.html no navegador. Os filtros funcionam offline. Cada pasta inclui CSV, consultas SQLite e um gerador em Python com testes de consistência.
+## Como explorar
+
+- **Painéis no navegador** — [Baixe o portfólio](https://github.com/lukkasladeira/portfolio-dados/archive/refs/heads/main.zip), extraia a pasta e abra [index.html](index.html) localmente no Mac ou Windows.
+- **Reprodução** — Com Python 3.10 ou superior, execute os scripts conforme os guias de cada estudo. As consultas rodam em SQLite, sem pacotes externos.
+- **Power BI** — Os projetos PBIP usam Power Query e medidas DAX. A estrutura dos arquivos de relatório foi conferida com os esquemas da Microsoft. A abertura, a atualização e a renderização no Power BI Desktop ainda precisam de validação no Windows.
+
+## Autoria e dados
 
 Projetos de minha autoria, desenvolvidos com o apoio de ferramentas de inteligência artificial. As análises utilizam dados sintéticos para simular cenários de negócio e demonstrar a aplicação prática de técnicas de análise de dados e tomada de decisão.
+
+[Lucas Ladeira no LinkedIn](https://www.linkedin.com/in/ladeiralucas/)
