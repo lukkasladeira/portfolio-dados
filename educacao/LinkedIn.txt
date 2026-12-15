@@ -1,0 +1,11 @@
+Se uma coordenação pedagógica tivesse tempo para conversar com 100 alunos, por onde começaria?
+
+Minha experiência com cursos de idiomas inspirou este projeto de análise de dados. Em uma base simulada de 1.000 estudantes, comparei cinco critérios de contato usando a frequência nas primeiras oito aulas.
+
+Com três ou mais faltas, a lista teria exatamente 100 alunos. Ela incluiria 33 das 75 desistências posteriores. Isso também significa que 42 ficariam de fora.
+
+Minha proposta seria combinar as conversas individuais com um canal de apoio aberto a todas as turmas. Para descobrir se a ação melhora a permanência, seria preciso testar o efeito em um piloto.
+
+Usei SQL, Python e um painel em HTML com apoio de IA. Os dados são fictícios e não representam instituições onde trabalhei.
+
+#AnaliseDeDados #Educacao #SQL #Python
