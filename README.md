@@ -19,4 +19,4 @@ Minha experiência em educação e gestão de projetos me levou a investigar com
 ## Explorar os painéis
 Baixe o repositório em Code → Download ZIP, extraia os arquivos e abra index.html no navegador. Os filtros funcionam offline. Cada pasta inclui CSV, consultas SQLite e um gerador em Python com testes de consistência.
 
-Os projetos foram desenvolvidos com apoio de IA na programação, simulação e apresentação. Todos os dados são sintéticos. Os resultados descrevem cenários didáticos.
+Projetos de minha autoria, desenvolvidos com o apoio de ferramentas de inteligência artificial. As análises utilizam dados sintéticos para simular cenários de negócio e demonstrar a aplicação prática de técnicas de análise de dados e tomada de decisão.
