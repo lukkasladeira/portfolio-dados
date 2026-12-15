@@ -1,0 +1,23 @@
+// Alunos ativos
+Alunos ativos = COUNTROWS(Alunos)
+
+// Desistências
+Desistências = SUM(Alunos[evasao])
+
+// Evasão
+Evasão = DIVIDE([Desistências], [Alunos ativos])
+
+// Permanência
+Permanência = DIVIDE([Alunos ativos] - [Desistências], [Alunos ativos])
+
+// Contatos
+Contatos = CALCULATE([Alunos ativos], KEEPFILTERS(Alunos[faltas] >= 3)) + 0
+
+// Saídas no grupo
+Saídas no grupo = CALCULATE([Desistências], KEEPFILTERS(Alunos[faltas] >= 3)) + 0
+
+// Cobertura
+Cobertura = DIVIDE([Saídas no grupo], [Desistências])
+
+// Fora do grupo
+Fora do grupo = [Desistências] - [Saídas no grupo]
